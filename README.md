@@ -24,7 +24,8 @@
 
 ### 🎯 Цель: Создать дружелюбный скрипт для знакомства с пользователем
 
-```flowchart TD
+```mermaid
+flowchart TD
     Start[🚀 Запуск name.sh] --> Question[❓ Вопрос: Как вас зовут?]
     Question --> Input[👤 Пользователь вводит имя]
     Input --> Greeting[✨ Вывод: Ну здравствуй, {имя}!]
@@ -49,7 +50,8 @@
 
 ### 🧮 Цель: Выполнить сложение двух введенных чисел
 
-```flowchart TD
+```mermaid
+flowchart TD
     Start[🧮 Запуск calculator.sh] --> Num1[🔢 Запрос первого числа]
     Num1 --> Num2[🔢 Запрос второго числа]
     Num2 --> Calculate[➕ Вычисление суммы]
@@ -76,7 +78,8 @@
 
 ### ⚖️ Цель: Определить, является ли число четным или нечетным
 
-```flowchart TD
+```mermaid
+flowchart TD
     Start[🔢 Запуск parity.sh] --> Input[📥 Ввод числа]
     Input --> Check{🔍 Проверка: number % 2 == 0 ?}
     
@@ -105,7 +108,8 @@
 
 ### 🏗️ Цель: Автоматизировать создание структуры веб-проекта
 
-```flowchart TD
+```mermaid
+flowchart TD
     Start[🚀 Запуск projectmaker.sh] --> Name[📝 Ввод названия проекта]
     Name --> Check{📂 Проверка существования папки}
     

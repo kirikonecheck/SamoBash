@@ -1,6 +1,7 @@
 # SamoBash
 
-```timeline
+```mermaid
+timeline
     title Последовательность заданий
     section Задание 1 :name.sh
         Вывод имени пользователя
@@ -28,7 +29,7 @@
 flowchart TD
     Start[🚀 Запуск name.sh] --> Question[❓ Вопрос: Как вас зовут?]
     Question --> Input[👤 Пользователь вводит имя]
-    Input --> Greeting[✨ Вывод: Ну здравствуй, {имя}!]
+    Input --> Greeting[✨ Вывод: Ну здравствуй, имя !]
     Greeting --> Welcome[🎉 Добро пожаловать в клуб!]
     Welcome --> End[✅ Завершение работы]
     

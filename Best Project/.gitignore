@@ -1,0 +1,36 @@
+# Временные файлы
+*.tmp
+*.temp
+*~
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Логи
+*.log
+logs/
+
+# Зависимости
+node_modules/
+vendor/
+
+# Сборка
+dist/
+build/
+*.min.js
+*.min.css
+
+# Конфиденциальные данные
+.env
+config.local.js
+secrets/
+credentials.json
+
+# Системные файлы
+.DS_Store
+Desktop.ini

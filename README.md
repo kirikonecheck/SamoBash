@@ -3,20 +3,20 @@
 ```mermaid
 timeline
     title Последовательность заданий
-    section Задание 1 :name.sh
-        Вывод имени пользователя
+    section Задание 1 :
+        name.sh
         : Проверка ввода
         : Вывод имени
-    section Задание 2 :calculator.sh
-        Калькулятор суммы
+    section Задание 2 :
+        calculator.sh
         : Сложение чисел
         : Вывод суммы
-    section Задание 3 :parity.sh
-        Проверка четности
+    section Задание 3 :
+        parity.sh
         : Анализ числа
         : Определение типа числа
-    section Задание 4 :projectmaker.sh
-        Создание структуры проекта
+    section Задание 4 :
+        projectmaker.sh
         : Автоматизация
         : Готовый шаблон
 ```

@@ -1,24 +1,17 @@
 # SamoBash
 
 ```mermaid
-timeline
-    title Последовательность заданий
-    section Задание 1 :
-        name.sh
-        : Проверка ввода
-        : Вывод имени
-    section Задание 2 :
-        calculator.sh
-        : Сложение чисел
-        : Вывод суммы
-    section Задание 3 :
-        parity.sh
-        : Анализ числа
-        : Определение типа числа
-    section Задание 4 :
-        projectmaker.sh
-        : Автоматизация
-        : Готовый шаблон
+graph TD
+    A["🐚 Начало проекта"] --> B["1️⃣ name.sh<br>Приветствие пользователя"]
+    A --> C["2️⃣ calculator.sh<br>Калькулятор суммы"]
+    A --> D["3️⃣ parity.sh<br>Проверка четности"]
+    A --> E["4️⃣ projectmaker.sh<br>Генератор проектов"]
+    
+    style A fill:#4CAF50,color:white
+    style B fill:#2196F3,color:white
+    style C fill:#FF9800,color:white
+    style D fill:#9C27B0,color:white
+    style E fill:#F44336,color:white
 ```
 
 ## Задание 1
